@@ -1,0 +1,94 @@
+{
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Apotheke am Bahnhof",
+      "lastContactDate": "2026-05-14T10:00:00Z",
+      "priority": "High",
+      "insights": [
+        {
+          "id": "i1",
+          "category": "inventory",
+          "title": "Strain X inventory likely running low based on 30-day order cycles.",
+          "confidenceScore": 0.92,
+          "supportingData": {
+            "type": "trend_chart",
+            "description": "Historical order frequency for Strain X",
+            "dataPoints": [
+              {"date": "2026-02-15", "quantity": 50},
+              {"date": "2026-03-16", "quantity": 55},
+              {"date": "2026-04-14", "quantity": 50}
+            ]
+          }
+        },
+        {
+          "id": "i2",
+          "category": "engagement",
+          "title": "Downloaded whitepaper on new compliance laws yesterday.",
+          "confidenceScore": 0.98,
+          "supportingData": {
+            "type": "activity_log",
+            "description": "Recent Digital Interactions",
+            "events": [
+              {"time": "2026-05-27T14:32:00Z", "action": "Whitepaper Download", "document": "Q3 Compliance Guidelines"}
+            ]
+          }
+        },
+        {
+          "id": "i3",
+          "category": "market_trend",
+          "title": "Local competitors are increasing stock of CBD tinctures.",
+          "confidenceScore": 0.75,
+          "supportingData": {
+            "type": "market_summary",
+            "description": "Aggregated regional purchasing data indicates a 15% uptick in CBD tincture orders in the last 7 days."
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "PharmaVita Berlin",
+      "lastContactDate": "2026-05-21T09:15:00Z",
+      "priority": "Medium",
+      "insights": [
+        {
+          "id": "i4",
+          "category": "inventory",
+          "title": "Consistent delay in ordering Topicals, potential churn risk.",
+          "confidenceScore": 0.81,
+          "supportingData": {
+            "type": "trend_chart",
+            "description": "Order intervals for Topicals",
+            "dataPoints": [
+              {"date": "2025-11-10", "quantity": 100},
+              {"date": "2026-01-15", "quantity": 100},
+              {"date": "2026-04-05", "quantity": 80}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "MediLeaf Dispensary",
+      "lastContactDate": "2026-05-01T16:45:00Z",
+      "priority": "Low",
+      "insights": [
+        {
+          "id": "i5",
+          "category": "engagement",
+          "title": "Attended 'Future of Medical Cannabis' webinar.",
+          "confidenceScore": 0.99,
+          "supportingData": {
+            "type": "activity_log",
+            "description": "Event Attendance",
+            "events": [
+              {"time": "2026-05-26T18:00:00Z", "action": "Webinar Attended", "document": "Future of Medical Cannabis"}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
